@@ -1495,6 +1495,76 @@
    "didascalia": "Cotton: 42 cents a pound in April 1920, under 12 by March 1921 — down 72% in eleven months. Corn fell 77% and wheat 65% by late 1921 (NBER Macrohistory). Many farmers had borrowed at 1920 prices: what happens to a debt when prices fall? Compare farm prices in NEXUS — link in bio. #economichistory #farming #cotton #prices #data",
    "copertina": "reels/covers/N-cotton1921.jpg",
    "copertina_ms": 2000
+  },
+  {
+   "id": "N-unemp1929-reel",
+   "codice": "N-unemp1929",
+   "tipo": "reel",
+   "data": "2027-01-05",
+   "ora": "12:30",
+   "titolo": "Would you quote 0.04%?",
+   "media": [
+    "reels/N-unemp1929-ig.mp4"
+   ],
+   "didascalia": "0.04% unemployment in August 1929? The number is in the NBER archive (a contemporary estimate by the National Industrial Conference Board). The Census annual average for 1929 is 3.2%. Two methods, two frequencies, two very different sentences in your essay.\n\nNEXUS flags jumps like this and tells you to check whether they are data errors or real events. It never decides for you.\n\nSave this for your next paper. Try it: free demo, link in bio.\n\nSource: NBER Macrohistory m08292a; U.S. Census Bureau, Historical Statistics, Series D 85–86. Screens: NEXUS public demo. Narration: synthetic voice.\n\n#economichistory #research #datascience #1929 #phdlife",
+   "copertina": "reels/covers/N-unemp1929-ig.jpg",
+   "copertina_ms": 500
+  },
+  {
+   "id": "N-debt1933-reel",
+   "codice": "N-debt1933",
+   "tipo": "reel",
+   "data": "2027-01-07",
+   "ora": "12:30",
+   "titolo": "The debt that grew by itself",
+   "media": [
+    "reels/N-debt1933-ig.mp4"
+   ],
+   "didascalia": "On 3 January we left a question open: what happens to a debt when prices fall?\n\nUS consumer prices fell 27% between September 1929 and March 1933 (CPI 17.3 → 12.6). A $1,000 loan stayed a $1,000 loan, but in 1929 money it weighed about $1,370. Irving Fisher named it in 1933: debt deflation.\n\nThe series is in the free NEXUS demo, with its source. Link in bio. Save this one for your next exam.\n\nSource: U.S. Bureau of Labor Statistics, CPI-U, via FRED; I. Fisher, “The Debt-Deflation Theory of Great Depressions”, Econometrica, 1933. Try it: NEXUS Financial Intelligence. Narration: synthetic voice.\n\n#deflation #economics #economichistory #greatdepression #study",
+   "copertina": "reels/covers/N-debt1933-ig.jpg",
+   "copertina_ms": 500
+  },
+  {
+   "id": "N-norswe-reel",
+   "codice": "N-norswe",
+   "tipo": "reel",
+   "data": "2027-01-09",
+   "ora": "12:30",
+   "titolo": "Two neighbours, two lines",
+   "media": [
+    "reels/N-norswe-ig.mp4"
+   ],
+   "didascalia": "In 1970 output per person was $20,269 in Sweden and $15,983 in Norway. In 1980 the lines cross. By 2022 it is $47,126 against $88,366 (Maddison Project, 2011 prices).\n\nNorway's Ekofisk field was discovered at the end of 1969. A tempting explanation, and a chart alone cannot prove it: that is why NEXUS writes “Correlation does not imply causation” under every comparison.\n\nWhich two countries should we compare next?\n\nSource: Maddison Project Database 2023 (Bolt and van Zanden, CC BY 4.0) via Our World in Data; Norwegian Petroleum. Try it: NEXUS Compare series, link in bio. Narration: synthetic voice.\n\n#norway #sweden #economichistory #dataviz #geography",
+   "copertina": "reels/covers/N-norswe-ig.jpg",
+   "copertina_ms": 500
+  },
+  {
+   "id": "N-unverified-reel",
+   "codice": "N-unverified",
+   "tipo": "reel",
+   "data": "2027-01-12",
+   "ora": "12:30",
+   "titolo": "Famous is not verified",
+   "media": [
+    "reels/N-unverified-ig.mp4"
+   ],
+   "didascalia": "Ben Bernanke received the Nobel Prize in economics in 2022. His 1983 paper on the Great Depression is a classic. In the NEXUS demo its entry still says “Unverified”.\n\nThe label is not a judgement on the author: it says that nobody has checked that record yet. Galbraith's The Great Crash, next to it, was compared with the Open Library catalogue: its label is different.\n\nSave this before your next bibliography. Try it: free demo, link in bio.\n\nSource: B. S. Bernanke, “Nonmonetary Effects of the Financial Crisis in the Propagation of the Great Depression”, American Economic Review 73(3), 1983; Nobel Prize Outreach, 2022. Narration: synthetic voice.\n\n#thesis #phdlife #research #bibliography #economics",
+   "copertina": "reels/covers/N-unverified-ig.jpg",
+   "copertina_ms": 500
+  },
+  {
+   "id": "N-jobs-stocks-reel",
+   "codice": "N-jobs-stocks",
+   "tipo": "reel",
+   "data": "2027-01-26",
+   "ora": "12:30",
+   "titolo": "Two recoveries, two speeds",
+   "media": [
+    "reels/N-jobs-stocks.mp4"
+   ],
+   "didascalia": "After 1929, jobs and stocks did not recover at the same speed.\n\nUS unemployment: 24.9% in 1933, 9.9% in 1941 (Census annual averages). Monthly series disagree: December 1941 is 3.6% in one, 6.9% in the other. The Dow closed at 381.17 on 3 September 1929 and only got back there on 23 November 1954 (nominal prices, dividends excluded).\n\nSave it for your next exam. Try it: free demo, link in bio.\n\nSource: U.S. Census Bureau, Historical Statistics, Series D 85–86; NBER m08292a, m08292b, m11009b; Federal Reserve History. Photos: Library of Congress. Narration: synthetic voice.\n\n#economichistory #greatdepression #unemployment #stockmarkethistory #research",
+   "copertina": "reels/covers/N-jobs-stocks.jpg",
+   "copertina_ms": 3000
   }
  ]
 }

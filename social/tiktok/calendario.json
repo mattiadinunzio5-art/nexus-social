@@ -957,6 +957,56 @@
    "titolo": "Cotton fell 72% in eleven months",
    "didascalia": "Cotton: 42 cents a pound in April 1920, under 12 by March 1921 — down 72% in eleven months. Corn fell 77% and wheat 65% by late 1921 (NBER Macrohistory). Many farmers had borrowed at 1920 prices: what happens to a debt when prices fall? Compare farm prices in NEXUS — link in bio. #economichistory #farming #cotton #prices #data",
    "copertina_ms": 2000
+  },
+  {
+   "id": "N-unemp1929-tiktok",
+   "codice": "N-unemp1929",
+   "data": "2027-01-04",
+   "ora": "13:00",
+   "media": "N-unemp1929-tt.mp4",
+   "titolo": "0.04% unemployment?",
+   "didascalia": "US unemployment, August 1929: 0.04%. It sits in a serious archive, and it still needs a check. NEXUS flags the jump and tells you to check: data error or real event? Which number would you have quoted? 👇 #economichistory #datacheck #1929 #history #studytok",
+   "copertina_ms": 500
+  },
+  {
+   "id": "N-debt1933-tiktok",
+   "codice": "N-debt1933",
+   "data": "2027-01-06",
+   "ora": "18:00",
+   "media": "N-debt1933-tt.mp4",
+   "titolo": "Your debt just got 37% heavier",
+   "didascalia": "Prices fell 27% in the US between September 1929 and March 1933. Loans didn't. So the same $1,000 debt weighed like about $1,370 in 1929 money. Falling prices: good news or bad news? 👇 #deflation #debt #economichistory #money #history",
+   "copertina_ms": 500
+  },
+  {
+   "id": "N-norswe-tiktok",
+   "codice": "N-norswe",
+   "data": "2027-01-08",
+   "ora": "13:00",
+   "media": "N-norswe-tt.mp4",
+   "titolo": "Sweden used to be richer than Norway",
+   "didascalia": "1970: Sweden is 27% richer than Norway. 1980: the lines cross. 2022: $88,366 vs $47,126 per person. Oil, found in 1969, is the easy answer. Is it the whole one? Tell us the next pair to compare 👇 #norway #sweden #economics #history #geography",
+   "copertina_ms": 500
+  },
+  {
+   "id": "N-unverified-tiktok",
+   "codice": "N-unverified",
+   "data": "2027-01-11",
+   "ora": "13:00",
+   "media": "N-unverified-tt.mp4",
+   "titolo": "Nobel winner. Unverified.",
+   "didascalia": "A 1983 paper by a Nobel laureate, and NEXUS still says “Unverified”. Not because it's wrong: because nobody has checked that entry yet. How many of the sources in your last essay did you actually open? 👇 #studytok #thesis #research #university #economics",
+   "copertina_ms": 500
+  },
+  {
+   "id": "N-jobs-stocks-tiktok",
+   "codice": "N-jobs-stocks",
+   "data": "2027-01-25",
+   "ora": "13:00",
+   "media": "N-jobs-stocks.mp4",
+   "titolo": "Two recoveries, two speeds",
+   "didascalia": "After 1929, US unemployment fell from 24.9% (1933) to 9.9% (1941, annual averages). The Dow closed above its 1929 high only on 23 November 1954. Two recoveries, two speeds. Which one do history books talk about? 👇 #greatdepression #stockmarkethistory #jobs #economichistory #1929",
+   "copertina_ms": 3000
   }
  ]
 }
