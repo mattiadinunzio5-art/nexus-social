@@ -1007,6 +1007,76 @@
    "titolo": "Two recoveries, two speeds",
    "didascalia": "After 1929, US unemployment fell from 24.9% (1933) to 9.9% (1941, annual averages). The Dow closed above its 1929 high only on 23 November 1954. Two recoveries, two speeds. Which one do history books talk about? 👇 #greatdepression #stockmarkethistory #jobs #economichistory #1929",
    "copertina_ms": 3000
+  },
+  {
+   "id": "N-dow1931-tiktok",
+   "codice": "N-dow1931",
+   "data": "2027-01-13",
+   "ora": "18:00",
+   "media": "N-dow1931-tt.mp4",
+   "titolo": "Dow down 77%. Is this the bottom?",
+   "didascalia": "December 1931. The Dow is down 77% from its 1929 peak. Is this the bottom? No hindsight allowed. History, not financial advice. Your answer 👇 #1931 #stockmarkethistory #greatdepression #history #economics",
+   "copertina_ms": 500
+  },
+  {
+   "id": "N-zimbabwe-tiktok",
+   "codice": "N-zimbabwe",
+   "data": "2027-01-15",
+   "ora": "13:00",
+   "media": "N-zimbabwe-tt.mp4",
+   "titolo": "The worst part of this chart is missing",
+   "didascalia": "Zimbabwe's inflation peaked at 557% in 2020, says the World Bank series. But the line starts in 2010. In September 2008 the IMF estimates almost 500 billion percent. Always check where a line starts. Which chart fooled you? 👇 #inflation #zimbabwe #datacheck #economics #history",
+   "copertina_ms": 500
+  },
+  {
+   "id": "N-tariff-crash-tiktok",
+   "codice": "N-tariff-crash",
+   "data": "2027-01-18",
+   "ora": "13:00",
+   "media": "N-tariff-crash-tt.mp4",
+   "titolo": "The tariff came after the crash",
+   "didascalia": "The 1929 crash: 24–29 October. The Smoot-Hawley Tariff: signed 17 June 1930, but already debated in 1929. Could it have played a part? NEXUS files that as a hypothesis, “to verify”. How would you label it? 👇 #1929 #tariffs #economichistory #history #datacheck",
+   "copertina_ms": 500
+  },
+  {
+   "id": "N-hindsight2007-tiktok",
+   "codice": "N-hindsight2007",
+   "data": "2027-01-20",
+   "ora": "18:00",
+   "media": "N-hindsight2007-tt.mp4",
+   "titolo": "2007. What could you see?",
+   "didascalia": "2007, with hindsight switched off. March: the impact of subprime “seems likely to be contained”. September: the Fed cuts. December: a recession begins, announced one year later. Obvious? Only now. 👇 #2008 #financialcrisis #history #economics #hindsight",
+   "copertina_ms": 500
+  },
+  {
+   "id": "N-blackmondays-tiktok",
+   "codice": "N-blackmondays",
+   "data": "2027-01-22",
+   "ora": "13:00",
+   "media": "N-blackmondays-tt.mp4",
+   "titolo": "Which Black Monday?",
+   "didascalia": "Black Monday: 1894, 1987, 2011 or 2020? Same name, four events, four dates. Which one came to your mind first? 👇 #blackmonday #history #stockmarkethistory #datacheck #trivia",
+   "copertina_ms": 500
+  },
+  {
+   "id": "N-buildlog44-tiktok",
+   "codice": "N-buildlog44",
+   "data": "2027-01-27",
+   "ora": "18:00",
+   "media": "N-buildlog44-tt.mp4",
+   "titolo": "We got our own number wrong",
+   "didascalia": "42% or 44%? We checked our own video and the number was wrong for the public demo. The score depends on what is in the archive. If you ever find a number of ours that doesn't match, tell us 👇 #buildinpublic #transparency #dataquality #history #startup",
+   "copertina_ms": 500
+  },
+  {
+   "id": "N-vienna1931-tiktok",
+   "codice": "N-vienna1931",
+   "data": "2027-01-29",
+   "ora": "13:00",
+   "media": "N-vienna1931-tt.mp4",
+   "titolo": "A bank crisis in Vienna. New York pays.",
+   "didascalia": "May 1931, Vienna. October 1931, New York. Two links, each with its source, connect a bank crisis to a rate hike in the middle of a depression. Would you have seen it coming? 👇 #1931 #goldstandard #economichistory #history #federalreserve",
+   "copertina_ms": 500
   }
  ]
 }
