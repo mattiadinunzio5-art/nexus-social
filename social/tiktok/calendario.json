@@ -4,7 +4,7 @@
  "servizio": "tiktok",
  "account": "nexus.analytic",
  "fuso_orario": "Europe/Rome",
- "base_url_media": "https://raw.githubusercontent.com/mattiadinunzio5-art/nexus-social/76da73e1ac17370ad17d5921e6139a9f14fc1db6/social/reels",
+ "base_url_media": "https://raw.githubusercontent.com/mattiadinunzio5-art/nexus-social/ff197ba05e9122a241c755de143755328ca68dd0/social/reels",
  "voci": [
   {
    "id": "U-KORBIRTH-tiktok",
@@ -1077,6 +1077,36 @@
    "titolo": "A bank crisis in Vienna. New York pays.",
    "didascalia": "May 1931, Vienna. October 1931, New York. Two links, each with its source, connect a bank crisis to a rate hike in the middle of a depression. Would you have seen it coming? 👇 #1931 #goldstandard #economichistory #history #federalreserve",
    "copertina_ms": 500
+  },
+  {
+   "id": "N-story1-tiktok",
+   "codice": "N-story1",
+   "data": "2027-01-01",
+   "ora": "16:00",
+   "media": "N-story1-tt.mp4",
+   "titolo": "100,000 views. 23 followers.",
+   "didascalia": "100,000 views. 23 followers. Follower 24? 👇 Also on Instagram and YouTube: @nexus.analytic. Synthetic voice. #buildinpublic #studentlife #history #economics #startup",
+   "copertina_ms": 3300
+  },
+  {
+   "id": "N-story2-tiktok",
+   "codice": "N-story2",
+   "data": "2027-01-02",
+   "ora": "16:00",
+   "media": "N-story2-tt.mp4",
+   "titolo": "He wrote to professors.",
+   "didascalia": "100+ emails. 14 replies. One changed his night. 👀 Also on Instagram and YouTube: @nexus.analytic. Synthetic voice. #buildinpublic #studentlife #university #history #startup",
+   "copertina_ms": 3100
+  },
+  {
+   "id": "N-story3-tiktok",
+   "codice": "N-story3",
+   "data": "2027-01-03",
+   "ora": "16:00",
+   "media": "N-story3-tt.mp4",
+   "titolo": "He told them the truth.",
+   "didascalia": "He could have said nothing. Would you have pressed Send? 👇 Also on Instagram and YouTube: @nexus.analytic. Synthetic voice. #buildinpublic #honesty #studentlife #university #history",
+   "copertina_ms": 2450
   }
  ]
 }

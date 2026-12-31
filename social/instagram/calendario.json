@@ -1699,6 +1699,48 @@
     "instagram/media/K2-5dates/post-07.jpg"
    ],
    "didascalia": "Five dates, each with its source.\n\n24 October 1929 · 17 June 1930 · November–December 1930 · 21 September 1931 · 6 March 1933\n\nEvery record is in the free NEXUS demo, with its date, its source and its reliability label. Save it for your next exam.\n\nTry it: link in bio.\n\nSource: Galbraith 1955; Kindleberger 1973; Friedman and Schwartz 1963; Eichengreen 1992 (as listed in the NEXUS public demo); U.S. Senate Historical Office. Photo: Library of Congress.\n\n#greatdepression #economichistory #history #study #research"
+  },
+  {
+   "id": "N-story1-reel",
+   "codice": "N-story1",
+   "tipo": "reel",
+   "data": "2027-01-01",
+   "ora": "16:00",
+   "titolo": "100,000 views. 23 followers.",
+   "media": [
+    "reels/N-story1-ig.mp4"
+   ],
+   "didascalia": "100,000 views on TikTok. 23 followers. Follower 24? 👇\n\nAlso on TikTok and YouTube: @nexus.analytic\n\nSynthetic voice.\n\n#buildinpublic #studentlife #history #economics #startup",
+   "copertina": "reels/covers/N-story1-ig.jpg",
+   "copertina_ms": 3300
+  },
+  {
+   "id": "N-story2-reel",
+   "codice": "N-story2",
+   "tipo": "reel",
+   "data": "2027-01-02",
+   "ora": "16:00",
+   "titolo": "He wrote to professors.",
+   "media": [
+    "reels/N-story2-ig.mp4"
+   ],
+   "didascalia": "100+ emails. 14 replies. One changed his night. 👀\n\nAlso on TikTok and YouTube: @nexus.analytic\n\nSynthetic voice.\n\n#buildinpublic #studentlife #university #history #startup",
+   "copertina": "reels/covers/N-story2-ig.jpg",
+   "copertina_ms": 3100
+  },
+  {
+   "id": "N-story3-reel",
+   "codice": "N-story3",
+   "tipo": "reel",
+   "data": "2027-01-03",
+   "ora": "16:00",
+   "titolo": "He told them the truth.",
+   "media": [
+    "reels/N-story3-ig.mp4"
+   ],
+   "didascalia": "He could have said nothing. Would you have pressed Send? 👇\n\nAlso on TikTok and YouTube: @nexus.analytic\n\nSynthetic voice.\n\n#buildinpublic #honesty #studentlife #university #history",
+   "copertina": "reels/covers/N-story3-ig.jpg",
+   "copertina_ms": 2450
   }
  ]
 }
